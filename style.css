@@ -18,15 +18,17 @@ body{
 }
 .first-content{
     background: linear-gradient(to bottom, #1e3a8a, #22d3ee);
-    width: 600px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #1e3a8a;
+    
+}
+.first{
+ width: 600px;
     height: 400px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border-radius: 20px;
-    box-shadow: 0 0 30px #1e3a8a;
-    
 }
 .name{
     font-size: 40px;
@@ -175,10 +177,7 @@ body{
 
 
 .back{
- background: linear-gradient(to bottom, #1e3a8a, #22d3ee);
-    
-    border-radius: 20px;
-    box-shadow: 0 0 30px #1e3a8a;
+ 
     display: none;
 }
 .items{
@@ -201,7 +200,19 @@ body{
     font-family: "Montserrat", sans-serif;
     color: white;
 }
-
+.btn3{
+     padding: 8px 18px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 20px;
+    background: #22d3ee;
+    color: #0f172a;
+    box-shadow: 0 0 10px rgba(26, 26, 26, 0.3);
+    cursor: pointer;
+}
 
 
 
@@ -211,7 +222,7 @@ body{
 
 
 @media (min-width:320px) and (max-width:575.99px){
-    .first-content{
+    .first{
     width: 300px;
     height: 400px;  
 }
@@ -291,12 +302,17 @@ body{
 .losser{
       font-size: 20px;
 }
+.btn3{
+     padding: 5px 15px;
+    font-size: 12px;
 }
-@media (min-width:576px) (max-width:767.99px){
-    .first-content{
+}
+@media (min-width:576px) and (max-width:767.99px){
+
+    .first{
     width: 400px;
     height: 400px;  
-}
+    }
 .name{
     font-size: 32px;
 }
@@ -373,9 +389,13 @@ body{
 .losser{
       font-size: 25px;
 }
+.btn3{
+     padding: 6px 16px;
+    font-size: 13px;
 }
-@media (min-width:768px) (max-width:991.99px){
-    .first-content{
+}
+@media (min-width:768px) and (max-width:991.99px){
+    .first{
     width: 500px;
     height: 400px;  
 }
@@ -403,5 +423,9 @@ body{
 }
 .losser{
       font-size: 30px;
+}
+.btn3{
+     padding: 7px 17px;
+    font-size: 14px;
 }
 }

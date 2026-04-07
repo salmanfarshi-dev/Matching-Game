@@ -43,6 +43,7 @@ btn1.addEventListener("click", function(){
 
  
 btn2.addEventListener("click", function(){
+   
   if(!inputtwo.value){
     check4.innerHTML = "Something Input"
     
@@ -72,4 +73,32 @@ btn2.addEventListener("click", function(){
       }
     }
   }
+})
+
+
+
+btn3.addEventListener("click", function(){
+   back.style.display = "none"
+   firstcontent.style.display = "inline-block"
+   inputone.value = ""
+   inputtwo.value = ""
+   chance.value = ""
+   count = 3; 
+   chance.innerHTML = `Chance : ${count}`;
+   check1.innerHTML = "";
+   check2.innerHTML = "";
+   check3.innerHTML = "";
+   check4.innerHTML = "";
+   check5.innerHTML = "";
+   check6.innerHTML = "";
+
+   check1.style.display = "none";
+   check2.style.display = "none";
+   check3.style.display = "none";
+   check4.style.display = "none";
+   check5.style.display = "none";
+   check6.style.display = "none";
+
+   win.innerHTML = ""; 
+   losser.innerHTML = ""; 
 })
