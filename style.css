@@ -201,16 +201,207 @@ body{
     font-family: "Montserrat", sans-serif;
     color: white;
 }
-.btn3{
-      padding: 8px 18px;
-      margin: 20px 0;
-    border: none;
-    outline: none;
-    border-radius: 10px;
+
+
+
+
+
+
+
+
+
+@media (min-width:320px) and (max-width:575.99px){
+    .first-content{
+    width: 300px;
+    height: 400px;  
+}
+.name{
+    font-size: 30px;
+}
+.name1{
+    font-size: 20px;
+}
+.inputone{
+    margin: 30px 0 20px 0;
+    padding: 8px 10px;
     font-size: 14px;
-    font-weight: 600;
-    background: #22d3ee;
-    color: #0f172a;
-    box-shadow: 0 0 10px rgba(26, 26, 26, 0.3);
-    cursor: pointer;
+}
+.inputone::placeholder{
+    font-size: 14px;
+}
+.inputone:focus{
+    font-size: 14px;  
+}
+.check1{
+    font-size: 12px;
+    
+}
+.check2{
+   font-size: 12px; 
+   
+}
+.check3{
+    font-size: 12px;
+    
+}
+.check4{
+    font-size: 12px;
+   
+}
+.check5{
+   font-size: 12px;
+   
+}
+.check6{
+    font-size: 12px;
+    
+}
+.btn1{
+    padding: 5px 15px;
+    font-size: 12px;
+}
+.st{
+     width: 320px;
+    height: 400px;
+}
+.chance{
+   margin: 30px 0 20px 0;
+   font-size: 12px;
+}
+.inputtwo{
+    font-size: 14px;
+}
+.inputtwo::placeholder{
+    font-size: 14px;
+}
+.inputtwo:focus{
+    font-size: 14px;
+}
+.btn2{
+    padding: 5px 15px;
+    font-size: 12px;
+}
+.items{
+    width: 320px;
+    height: 400px;
+}
+.win{
+  font-size: 20px;
+}
+.losser{
+      font-size: 20px;
+}
+}
+@media (min-width:576px) (max-width:767.99px){
+    .first-content{
+    width: 400px;
+    height: 400px;  
+}
+.name{
+    font-size: 32px;
+}
+.name1{
+    font-size: 25px;
+}
+.inputone{
+    margin: 32px 0 20px 0;
+    padding: 8px 10px;
+    font-size: 14px;
+}
+.inputone::placeholder{
+    font-size: 14px;
+}
+.inputone:focus{
+    font-size: 14px;  
+}
+.check1{
+    font-size: 12px;
+    
+}
+.check2{
+   font-size: 12px; 
+   
+}
+.check3{
+    font-size: 12px;
+    
+}
+.check4{
+    font-size: 12px;
+   
+}
+.check5{
+   font-size: 12px;
+   
+}
+.check6{
+    font-size: 12px;
+    
+}
+.btn1{
+    padding: 6px 16px;
+    font-size: 13px;
+}
+.st{
+     width: 400px;
+    height: 400px;
+}
+.chance{
+   margin: 32px 0 20px 0;
+   font-size: 13px;
+}
+.inputtwo{
+    font-size: 14px;
+}
+.inputtwo::placeholder{
+    font-size: 14px;
+}
+.inputtwo:focus{
+    font-size: 14px;
+}
+.btn2{
+    padding: 6px 16px;
+    font-size: 12px;
+}
+.items{
+    width: 400px;
+    height: 400px;
+}
+.win{
+  font-size: 25px;
+}
+.losser{
+      font-size: 25px;
+}
+}
+@media (min-width:768px) (max-width:991.99px){
+    .first-content{
+    width: 500px;
+    height: 400px;  
+}
+.name{
+    font-size: 38px;
+}
+.name1{
+    font-size: 30px;
+}
+
+.st{
+     width: 500px;
+    height: 400px;
+}
+
+
+
+
+.items{
+    width: 500px;
+    height: 400px;
+}
+.win{
+  font-size: 30px;
+}
+.losser{
+      font-size: 30px;
+}
 }
