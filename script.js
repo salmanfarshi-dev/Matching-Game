@@ -92,13 +92,6 @@ btn3.addEventListener("click", function(){
    check5.innerHTML = "";
    check6.innerHTML = "";
 
-   check1.style.display = "none";
-   check2.style.display = "none";
-   check3.style.display = "none";
-   check4.style.display = "none";
-   check5.style.display = "none";
-   check6.style.display = "none";
-
    win.innerHTML = ""; 
    losser.innerHTML = ""; 
 })
